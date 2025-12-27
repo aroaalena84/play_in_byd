@@ -1,0 +1,11 @@
+# Ignore all .env files in all folders
+*.env
+
+# Ignore node_modules everywhere
+node_modules/
+
+# Ignore client build output
+/client/dist/
+
+# Ignore server uploads
+/server/uploads/

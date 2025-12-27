@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Custom Scrollbar Utilities */
+.scrollbar-style::-webkit-scrollbar {
+    width: 7px;
+    background-color: #1e2939;
+}
+
+.scrollbar-style::-webkit-scrollbar-thumb {
+    background-color: #4b5563;
+    border-radius: 4px;
+}
+
+.scrollbar-style::-webkit-scrollbar-track {
+    background-color: #1e2939;
+}
