@@ -9,13 +9,13 @@ import {
   FaChartBar,
   FaTimes,
   FaDatabase,
-  FaUsersCog,
+  // FaUsersCog,
   FaGamepad,
-  FaRegFileAlt,
-  FaTh,
+  // FaRegFileAlt,
+  // FaTh,
   FaMoneyBillWave,
 } from "react-icons/fa";
-import logo from "../assets/logo.png";
+import logo from "../assets/logo1.png";
 import AxiosHandle from "../utils/axiosHandle";
 import Swal from "sweetalert2";
 import { menusData, subMenusData } from "../utils/otherFix_values";
@@ -397,13 +397,13 @@ function SideMenu() {
             userAccess_array_state_context={userAccess_array_state_context}
           />
 
-          <LinkItem
+          {/* <LinkItem
             title="Admin Management"
             to="/sub-admin-management"
             icon={<FaUsersCog />}
             onToggle={toggleMenu}
             userAccess_array_state_context={userAccess_array_state_context}
-          />
+          /> */}
 
           <LinkItem
             title="User Management"
@@ -491,7 +491,7 @@ function SideMenu() {
           </MenuItem>
 
           {/* star line game menu */}
-          <MenuItem
+          {/* <MenuItem
             id="main-starline"
             title="Main Starline"
             to="#"
@@ -531,20 +531,14 @@ function SideMenu() {
               userAccess_array_state_context={userAccess_array_state_context}
             />
 
-            {/* Main starline bookie corner data */}
+            
             <SubMenuLink
               to="/main-starline/bookie-corner-data"
               label="Bookie Corner(SL)"
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
             />
-            {/* <SubMenuLink to="/main-starline/result-history" label="Result History" /> */}
-            {/* <SubMenuLink
-              to="/main-starline/sell-report"
-              label="Sell Report"
-              onToggle={toggleMenu}
-              userAccess_array_state_context={userAccess_array_state_context}
-            /> */}
+        
             <SubMenuLink
               to="/main-starline/winning-report"
               label="Winning Report"
@@ -557,10 +551,10 @@ function SideMenu() {
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
             />
-          </MenuItem>
+          </MenuItem> */}
 
           {/* main jackpot game menu */}
-          <MenuItem
+          {/* <MenuItem
             id="main-jackpot"
             title="Main Jackpot"
             to="#"
@@ -605,22 +599,17 @@ function SideMenu() {
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
             />
-            {/* <SubMenuLink
-              to="/main-jackpot/sell-report"
-              label="Sell report"
-              onToggle={toggleMenu}
-              userAccess_array_state_context={userAccess_array_state_context}
-            /> */}
+       
             <SubMenuLink
               to="/main-jackpot/bid-revert"
               label="Bid Revert(JP)"
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
             />
-          </MenuItem>
+          </MenuItem> */}
 
           {/* bookie corner */}
-          <MenuItem
+          {/* <MenuItem
             id="bookie-corner"
             title="Bookie Corner"
             to="#"
@@ -641,7 +630,7 @@ function SideMenu() {
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
             />
-          </MenuItem>
+          </MenuItem> */}
 
           {/* report management */}
           <MenuItem
@@ -764,30 +753,30 @@ function SideMenu() {
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
             />
-            <SubMenuLink
+            {/* <SubMenuLink
               to="/settings/app-update"
               label="App Update"
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
-            />
+            /> */}
             <SubMenuLink
               to="/settings/manual-payment-mode"
               label="Manual Payment Mode"
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
             />
-            <SubMenuLink
+            {/* <SubMenuLink
               to="/settings/auto-result"
               label="Auto Result"
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
-            />
-            <SubMenuLink
+            /> */}
+            {/* <SubMenuLink
               to="/settings/landing-page"
               label="Landing Page"
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
-            />
+            /> */}
             <SubMenuLink
               to="/settings/main-settings"
               label="Main Settings"
@@ -817,18 +806,18 @@ function SideMenu() {
               label="Manage Games"
               onToggle={toggleMenu}
             /> */}
-            <SubMenuLink
+            {/* <SubMenuLink
               to="/settings/payment-gateway-settings"
               label="Payment Gateway Settings"
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
-            />
-            <SubMenuLink
+            /> */}
+            {/* <SubMenuLink
               to="/settings/image-slider"
               label="Image Slider"
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
-            />
+            /> */}
             {/* <SubMenuLink
               to="/settings/home-popup-msg"
               label="Home Popup Msg"
@@ -837,7 +826,7 @@ function SideMenu() {
           </MenuItem>
 
           {/* notice management */}
-          <MenuItem
+          {/* <MenuItem
             id="notice-management"
             title="Notice Management"
             to="#"
@@ -864,7 +853,7 @@ function SideMenu() {
               onToggle={toggleMenu}
               userAccess_array_state_context={userAccess_array_state_context}
             />
-          </MenuItem>
+          </MenuItem> */}
         </nav>
       </div>
       <div className="flex flex-col align-stretch flex-1 overflow-hidden">
