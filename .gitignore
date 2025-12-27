@@ -9,3 +9,5 @@ node_modules/
 
 # Ignore server uploads
 /server/uploads/
+
+/server/helper/serviceAccountKey.jsonserver/helper/serviceAccountKey.json 
